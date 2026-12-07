@@ -119,3 +119,4 @@ footer a { color: #fff; }
 .gallery figcaption a { color: var(--tide); font-weight: 700; }
 .gallery figure.narrow { grid-column: 1 / -1; justify-self: center; width: calc(50% - 9px); }
 @media (max-width: 760px) { .gallery figure.narrow { width: 100%; } }
+.grid.one { grid-template-columns: 1fr; }
